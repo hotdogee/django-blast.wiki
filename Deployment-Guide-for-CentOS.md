@@ -15,7 +15,7 @@ This project needs Python2.7, Django1.7 and mod_wsgi compiled by Python2.7+, and
 
 ## Install and Run on Development Environment
 ### Install RabbitMQ Server
-Reference: <http://www.rabbitmq.com/download.html>
+Reference: <http://www.tecmint.com/install-google-chrome-on-redhat-centos-fedora-linux/>
 * Install EPEL package    
  `rpm -Uvh  http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm`
 * Install Erlang:    
